@@ -139,7 +139,7 @@ hr {
 
 /*Section Padding CSS*/
 .section-padding {
-  padding: 0px 0;
+  padding: 55px 0;
 }
 @media only screen and (min-width: 992px) and (max-width: 1200px) {
   .section-padding {
@@ -423,7 +423,7 @@ input.form-control {
 }
 
 .theme-bg {
-  background: white;
+  background: #DB7C37;
 }
 
 .dark-bg {
@@ -914,13 +914,13 @@ input[type=search]::-webkit-search-results-decoration {
   padding-bottom: 300px;
 }
 
-/* .pt-400 {
+.pt-400 {
   padding-top: 400px;
 }
 
 .pb-400 {
   padding-bottom: 400px;
-} */
+}
 
 .pl-10 {
   padding-left: 10px;
@@ -3444,13 +3444,11 @@ input[type=search]::-webkit-search-results-decoration {
 @media only screen and (min-width: 768px) and (max-width: 991px) {
   #about-1 .about-content-wrap {
     padding-right: 0px;
-    
   }
 }
 @media (max-width: 767px) {
   #about-1 .about-content-wrap {
     padding-right: 0px;
-    margin-top: -90px;
   }
 }
 #about-1 span.contact-icon {
